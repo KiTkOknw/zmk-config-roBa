@@ -175,7 +175,7 @@
 //            key-positions = <19 20>; // 例: K と L
 //            bindings = <&mkp RCLK>;  // 右クリック
 //        };
-//    };
+    };
 
 //    macros {
 //        to_layer_0: to_layer_0 {
