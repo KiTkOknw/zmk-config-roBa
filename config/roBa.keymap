@@ -308,6 +308,16 @@
 //            tapping-term-ms = <175>;   // 長押し判定の時間（ミリ秒）
 //            bindings = <&mo>, <&mkp>;  // 1つ目が長押し時（MO）、2つ目が短押し時（MKP）
 //        };
+
+        pht_lt_long: pointer_hold_tap_layer {
+            compatible = "modula,behavior-pointer-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <350>; /* デフォルトの 200 から延長 */
+            hold-while-undecided;
+            bindings = <&mo>, <&mkp>;
+        };
+
     };
 
     keymap {
@@ -316,9 +326,9 @@
         default_layer {
             bindings = <
 &kp Q             &kp W             &kp E          &kp R          &kp T                                                           &kp Y        &kp U          &lt 5 I            &kp O                &kp P
-&kp A             &kp S             &kp D          &kp F          &kp G             &none                          &none          &kp H        &kp J          &kp K              &kp L                &jis_semi          //&jis_semi RMETA 0
-&hm_l LGUI Z      &hm_l LEFT_ALT X  &hm_l LSHFT C  &hm_l LCTRL V  &kp B             &none                          &none          &kp N        &hm_r RCTRL M  &hm_r RSHIFT COMMA &hm_r RIGHT_ALT DOT  &hm_r RMETA SLASH  //&lt 5 SLASH
-&none             &none             &none          &mo 5          &pht_lt 2 LCLK    &kp SPACE                      &kp ENTER      &pht_lt 1 RCLK                                                      &none
+&kp A             &kp S             &kp D          &kp F          &kp G                  &none                          &none          &kp H        &kp J          &kp K              &kp L                &jis_semi          //&jis_semi RMETA 0
+&hm_l LGUI Z      &hm_l LEFT_ALT X  &hm_l LSHFT C  &hm_l LCTRL V  &kp B                  &none                          &none          &kp N        &hm_r RCTRL M  &hm_r RSHIFT COMMA &hm_r RIGHT_ALT DOT  &hm_r RMETA SLASH  //&lt 5 SLASH
+&none             &none             &none          &mo 5          &pht_lt_long 2 LCLK    &kp SPACE                      &kp ENTER      &pht_lt_long 1 RCLK                                                 &none
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
