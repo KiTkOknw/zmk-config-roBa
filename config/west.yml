@@ -6,7 +6,7 @@ manifest:
       url-base: https://github.com/kumamuk-git
     - name: oleksandrmaslov
       url-base: https://github.com/oleksandrmaslov
-    - name: BP
+    - name: taichan1113
       url-base: https://github.com/taichan1113
   projects:
     - name: zmk
@@ -19,8 +19,8 @@ manifest:
     - name: zmk-pointing-acceleration
       remote: oleksandrmaslov
       revision: main
-    - name: zmk-behavior-quick-scroll
-      remote: BP
+    - name: zmk-behavior-pointer-hold-tap
+      remote: taichan1113
       revision: main
   self:
     path: config
