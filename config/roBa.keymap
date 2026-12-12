@@ -318,7 +318,7 @@
             bindings = <&mo>, <&mkp>;
         };
         pht_lt_rght: pointer_hold_tap_layer_right {
-            compatible = "modula,behavior-hold-tap";
+            compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
             tapping-term-ms = <150>; /* デフォルトの 200 から延長 */
