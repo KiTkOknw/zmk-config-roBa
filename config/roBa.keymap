@@ -326,7 +326,7 @@
         default_layer {
             bindings = <
 &kp Q             &kp W             &kp E          &kp R          &kp T                                                                &kp Y        &kp U          &lt 5 I            &kp O                &kp P
-&kp A             &hm_l LEFT_ALT S  &hm_l LSHFT D  &hm_l LCTRL F  &kp G                  &none                          &none          &kp H        &hm_r RCTRL J  &hm_r RSHIFT K     &hm_r RIGHT_ALT      &&jis_semi RMETA 0 //&jis_semi RMETA 0
+&kp A             &hm_l LEFT_ALT S  &hm_l LSHFT D  &hm_l LCTRL F  &kp G                  &none                          &none          &kp H        &hm_r RCTRL J  &hm_r RSHIFT K     &hm_r RIGHT_ALT      &jis_semi RMETA 0 //&jis_semi RMETA 0
 &hm_l LGUI Z      &kp X             &kp C          &kp V          &kp B                  &none                          &none          &kp N        &kp M          &kp COMMA          &kp DOT              &kp SLASH          //&lt 5 SLASH
 &none             &none             &none          &mo 5          &pht_lt_long 2 LCLK    &kp SPACE                      &kp ENTER      &pht_lt_long 1 RCLK                                                 &none
             >;
