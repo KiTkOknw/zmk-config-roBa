@@ -36,7 +36,7 @@
 
 #define HM_TAPPING_TERM 200
 #define HM_TAPPING_TERM_FAST 200
-#define HM_PRIOR_IDLE 150
+#define HM_PRIOR_IDLE 120
 
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
@@ -325,9 +325,9 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W             &kp E          &kp R          &kp T                                                           &kp Y        &kp U          &lt 5 I            &kp O                &kp P
-&kp A             &kp S             &kp D          &kp F          &kp G                  &none                          &none          &kp H        &kp J          &kp K              &kp L                &jis_semi          //&jis_semi RMETA 0
-&hm_l LGUI Z      &hm_l LEFT_ALT X  &hm_l LSHFT C  &hm_l LCTRL V  &kp B                  &none                          &none          &kp N        &hm_r RCTRL M  &hm_r RSHIFT COMMA &hm_r RIGHT_ALT DOT  &hm_r RMETA SLASH  //&lt 5 SLASH
+&kp Q             &kp W             &kp E          &kp R          &kp T                                                                &kp Y        &kp U          &lt 5 I            &kp O                &kp P
+&kp A             &hm_l LEFT_ALT S  &hm_l LSHFT D  &hm_l LCTRL F  &kp G                  &none                          &none          &kp H        &hm_r RCTRL J  &hm_r RSHIFT K     &hm_r RIGHT_ALT      &&jis_semi RMETA 0 //&jis_semi RMETA 0
+&hm_l LGUI Z      &kp X             &kp C          &kp V          &kp B                  &none                          &none          &kp N        &kp M          &kp COMMA          &kp DOT              &kp SLASH          //&lt 5 SLASH
 &none             &none             &none          &mo 5          &pht_lt_long 2 LCLK    &kp SPACE                      &kp ENTER      &pht_lt_long 1 RCLK                                                 &none
             >;
 
