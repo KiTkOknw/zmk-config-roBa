@@ -309,7 +309,7 @@
 //            bindings = <&mo>, <&mkp>;  // 1つ目が長押し時（MO）、2つ目が短押し時（MKP）
 //        };
 
-        pht_lt_left: pointer_hold_tap_layer {
+        pht_lt_left: pointer_hold_tap_layer_left {
             compatible = "modula,behavior-pointer-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
@@ -317,7 +317,7 @@
             hold-while-undecided;
             bindings = <&mo>, <&mkp>;
         };
-        pht_lt_rght: pointer_hold_tap_layer {
+        pht_lt_rght: pointer_hold_tap_layer_right {
             compatible = "modula,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
