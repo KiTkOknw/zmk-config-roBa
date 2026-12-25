@@ -325,6 +325,24 @@
             hold-while-undecided;
             bindings = <&mo>, <&mkp>;
         };
+        // 長押しで &mo、タップで &mkp を発動するカスタムHold-Tap
+        mo_mkp_left: layer_tap_mouse {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <200>; // 2回連続で押した2回目を長押しするとドラッグになる
+            bindings = <&mo>, <&mkp>;
+        };
+        // 長押しで &mo、タップで &mkp を発動するカスタムHold-Tap
+        mo_mkp_rght: layer_tap_mouse {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <200>; // 2回連続で押した2回目を長押しするとドラッグになる
+            bindings = <&mo>, <&mkp>;
+        };
     };
 
     keymap {
@@ -335,7 +353,7 @@
 &kp Q             &kp W             &kp E          &kp R          &kp T                                                                &kp Y        &kp U          &lt 5 I            &kp O                &kp P
 &hm_l LGUI A      &hm_l LEFT_ALT S  &hm_l LSHFT D  &hm_l LCTRL F  &kp G                  &none                          &none          &kp H        &hm_r RCTRL J  &hm_r RSHIFT K     &hm_r RIGHT_ALT L    &mt_semi RMETA 0  //&jis_semi RMETA 0
 &kp Z             &kp X             &kp C          &kp V          &kp B                  &none                          &none          &kp N        &kp M          &kp COMMA          &kp DOT              &kp SLASH          //&lt 5 SLASH
-&none             &none             &none          &mo 5          &pht_lt_left 2 LCLK    &kp SPACE                      &kp ENTER      &pht_lt_rght 1 RCLK                                                 &none
+&none             &none             &none          &mo 5          &mo_mkp_left 2 LCLK    &kp SPACE                      &kp ENTER      &mo_mkp_rght 1 RCLK                                                 &none
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
