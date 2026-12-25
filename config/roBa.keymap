@@ -326,7 +326,7 @@
 //            bindings = <&mo>, <&mkp>;
 //        };
         // 長押しで &mo、タップで &mkp を発動するカスタムHold-Tap
-        mo_mkp_left: layer_tap_mouse {
+        mo_mkp_left: layer_tap_mouse_left {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
@@ -335,7 +335,7 @@
             bindings = <&mo>, <&mkp>;
         };
         // 長押しで &mo、タップで &mkp を発動するカスタムHold-Tap
-        mo_mkp_rght: layer_tap_mouse {
+        mo_mkp_rght: layer_tap_mouse_rght {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
