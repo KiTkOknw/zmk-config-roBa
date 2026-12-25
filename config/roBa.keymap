@@ -309,22 +309,22 @@
 //            bindings = <&mo>, <&mkp>;  // 1つ目が長押し時（MO）、2つ目が短押し時（MKP）
 //        };
 
-        pht_lt_left: pointer_hold_tap_layer_left {
-            compatible = "modula,behavior-pointer-hold-tap";
-            #binding-cells = <2>;
-            flavor = "hold-preferred";
-            tapping-term-ms = <200>; /* デフォルトの 200 から延長 */
-            hold-while-undecided;
-            bindings = <&mo>, <&mkp>;
-        };
-        pht_lt_rght: pointer_hold_tap_layer_right {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "hold-preferred";
-            tapping-term-ms = <150>; /* デフォルトの 200 から延長 */
-            hold-while-undecided;
-            bindings = <&mo>, <&mkp>;
-        };
+//        pht_lt_left: pointer_hold_tap_layer_left {
+//            compatible = "modula,behavior-pointer-hold-tap";
+//            #binding-cells = <2>;
+//            flavor = "hold-preferred";
+//            tapping-term-ms = <200>; /* デフォルトの 200 から延長 */
+//            hold-while-undecided;
+//            bindings = <&mo>, <&mkp>;
+//        };
+//        pht_lt_rght: pointer_hold_tap_layer_right {
+//            compatible = "zmk,behavior-hold-tap";
+//            #binding-cells = <2>;
+//            flavor = "hold-preferred";
+//            tapping-term-ms = <150>; /* デフォルトの 200 から延長 */
+//            hold-while-undecided;
+//            bindings = <&mo>, <&mkp>;
+//        };
         // 長押しで &mo、タップで &mkp を発動するカスタムHold-Tap
         mo_mkp_left: layer_tap_mouse {
             compatible = "zmk,behavior-hold-tap";
