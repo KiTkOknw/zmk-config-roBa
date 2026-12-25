@@ -313,7 +313,7 @@
             compatible = "modula,behavior-pointer-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
-            tapping-term-ms = <200>; /* デフォルトの 200 から延長 */
+            tapping-term-ms = <250>; /* デフォルトの 200 から延長 */
             hold-while-undecided;
             bindings = <&mo>, <&mkp>;
         };
@@ -321,7 +321,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
-            tapping-term-ms = <150>; /* デフォルトの 200 から延長 */
+            tapping-term-ms = <250>; /* デフォルトの 200 から延長 */
             hold-while-undecided;
             bindings = <&mo>, <&mkp>;
         };
