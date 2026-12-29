@@ -383,7 +383,7 @@
         SCROLL {
             bindings = <
 &trans  &trans  &trans     &trans     &trans                           &trans        &trans        &trans        &trans        &trans
-&trans  &trans  &trans     &trans     &trans  &trans           &trans  &trans        &kp K_APP     &trans        &trans        &trans
+&trans  &trans  &trans     &mkp LCLK  &trans  &trans           &trans  &trans        &kp K_APP     &trans        &trans        &trans
 &trans  &trans  &trans     &trans     &trans  &trans           &trans  &trans        &trans        &trans        &trans        &trans
 &trans  &trans  &trans     &trans     &trans  &trans           &trans  &trans                                                  &trans
             >;
